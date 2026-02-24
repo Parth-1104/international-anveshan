@@ -2,7 +2,7 @@ data/
 !data/.gitignore
 
 # models/
-trained_models/
+# trained_models/
 mlruns/
 testpip/
 test/
