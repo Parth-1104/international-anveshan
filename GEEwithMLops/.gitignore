@@ -1,0 +1,23 @@
+data/
+!data/.gitignore
+
+# models/
+trained_models/
+mlruns/
+testpip/
+test/
+
+.env
+
+.dvc/cache/
+.dvc/tmp/
+
+reports/
+
+data/raw/
+data/processed/
+data/interim/
+data/external/
+data/external/
+testpip/
+src/nadinetra-ee-key.json

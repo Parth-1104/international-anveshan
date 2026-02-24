@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      - GOOGLE_APPLICATION_CREDENTIALS=/app/nadinetra-ee-key.json
+    volumes:
+      - ./nadinetra-ee-key.json:/app/nadinetra-ee-key.json:ro
+      - ./models:/app/models:ro
